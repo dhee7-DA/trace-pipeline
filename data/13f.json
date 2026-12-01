@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-11-28T05:05:42.286537Z",
+  "generated_at_utc": "2026-12-01T12:20:56.338137Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -25697,8 +25697,8 @@
           "value_thousands_usd": 3702374,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "AMPG",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "AMPLITECH GROUP INC",
@@ -25706,8 +25706,8 @@
           "value_thousands_usd": 44902,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "AMPG",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "AMPLITUDE INC",
@@ -38648,8 +38648,8 @@
           "value_thousands_usd": 33665,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BTBD",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BTCS INC",
@@ -58880,8 +58880,8 @@
           "value_thousands_usd": 1636560,
           "shares": null,
           "action": "Increased",
-          "ticker": "ELMES",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "ELME COMMUNITIES",
@@ -58889,8 +58889,8 @@
           "value_thousands_usd": 172338,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "ELMES",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "ELMET GROUP CO (THE)",
@@ -65756,8 +65756,8 @@
           "value_thousands_usd": 81554,
           "shares": null,
           "action": "Increased",
-          "ticker": "FNGR",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FINGERMOTION INC",
@@ -65765,8 +65765,8 @@
           "value_thousands_usd": 8071,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "FNGR",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FINVOLUTION GROUP",
@@ -77420,8 +77420,8 @@
           "value_thousands_usd": 199412,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "GRDX",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "GRIFFON CORP",
@@ -116696,8 +116696,8 @@
           "value_thousands_usd": 14986,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENDOOR TECHNOLOGIES INC",
@@ -116705,8 +116705,8 @@
           "value_thousands_usd": 17286543,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENDOOR TECHNOLOGIES INC",
@@ -116714,8 +116714,8 @@
           "value_thousands_usd": 20106483,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENDOOR TECHNOLOGIES INC",
@@ -116723,8 +116723,8 @@
           "value_thousands_usd": 10632057,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENDOOR TECHNOLOGIES INC",
@@ -116732,8 +116732,8 @@
           "value_thousands_usd": 3329,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENDOOR TECHNOLOGIES INC",
@@ -116741,8 +116741,8 @@
           "value_thousands_usd": 2157,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENDOOR TECHNOLOGIES INC",
@@ -116750,8 +116750,8 @@
           "value_thousands_usd": 2187,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OPEN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "OPENLANE INC",
@@ -118658,8 +118658,8 @@
           "value_thousands_usd": 1345385,
           "shares": null,
           "action": "Increased",
-          "ticker": "PCRX",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "PACIRA BIOSCIENCES INC",
@@ -118667,8 +118667,8 @@
           "value_thousands_usd": 235470,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "PCRX",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "PACKAGING CORP AMER",
@@ -123509,8 +123509,8 @@
           "value_thousands_usd": 227652,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "PBK",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "POWERCOMPUTE INC",
@@ -138539,8 +138539,8 @@
           "value_thousands_usd": 389199,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "SSTI",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "SOURCE CAPITAL",
