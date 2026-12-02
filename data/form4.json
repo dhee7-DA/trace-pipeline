@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-01T12:20:38.939258Z",
+  "generated_at_utc": "2026-12-02T18:37:41.702949Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
     {
@@ -509,6 +509,46 @@
     {
       "issuerTicker": "MSFT",
       "issuerName": "MICROSOFT CORP",
+      "ownerName": "Jolla Alice L.",
+      "role": "Chief Accounting Officer",
+      "periodOfReport": "2026-11-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/",
+      "transactions": [
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-11-30",
+          "shares": 442.395,
+          "pricePerShare": 492.85,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-01",
+      "accessionNumber": "0000789019-26-000240",
+      "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "MSFT",
+      "issuerName": "MICROSOFT CORP",
+      "ownerName": "Coleman Amy",
+      "role": "EVP, Chief Human Resources Off",
+      "periodOfReport": "2026-11-30",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/",
+      "transactions": [
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-11-30",
+          "shares": 449.257,
+          "pricePerShare": 492.85,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-01",
+      "accessionNumber": "0000789019-26-000239",
+      "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "MSFT",
+      "issuerName": "MICROSOFT CORP",
       "ownerName": "Coleman Amy",
       "role": "EVP, Chief Human Resources Off",
       "periodOfReport": "2026-11-16",
@@ -786,72 +826,6 @@
       "filedDate": "2026-09-15",
       "accessionNumber": "0000789019-26-000213",
       "filingLagDays": 0
-    },
-    {
-      "issuerTicker": "MSFT",
-      "issuerName": "MICROSOFT CORP",
-      "ownerName": "Hood Amy",
-      "role": "EVP, Chief Financial Officer",
-      "periodOfReport": "2026-09-14",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000212/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-14",
-          "shares": 4339.0,
-          "pricePerShare": 495.974,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-14",
-          "shares": 10433.0,
-          "pricePerShare": 496.9118,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-14",
-          "shares": 9821.0,
-          "pricePerShare": 497.7849,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-14",
-          "shares": 4305.0,
-          "pricePerShare": 498.8845,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-14",
-          "shares": 8834.0,
-          "pricePerShare": 500.1135,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-14",
-          "shares": 3942.0,
-          "pricePerShare": 500.783,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-09-15",
-      "accessionNumber": "0000789019-26-000212",
-      "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "MSFT",
-      "issuerName": "MICROSOFT CORP",
-      "ownerName": "Walmsley Emma N",
-      "role": "Director",
-      "periodOfReport": "2026-09-10",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000208/",
-      "transactions": [],
-      "filedDate": "2026-09-11",
-      "accessionNumber": "0000789019-26-000208"
     },
     {
       "issuerTicker": "NVDA",
@@ -7105,6 +7079,47 @@
     {
       "issuerTicker": "KO",
       "issuerName": "COCA COLA CO",
+      "ownerName": "Braun Henrique",
+      "role": "CEO",
+      "periodOfReport": "2026-11-27",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-11-27",
+          "shares": 38387.0,
+          "pricePerShare": 44.475,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-11-27",
+          "shares": 38387.0,
+          "pricePerShare": 97.1277,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-11-27",
+          "shares": 55500.0,
+          "pricePerShare": 40.89,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-11-27",
+          "shares": 55500.0,
+          "pricePerShare": 97.3928,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-01",
+      "accessionNumber": "0000021344-26-000179",
+      "filingLagDays": 4
+    },
+    {
+      "issuerTicker": "KO",
+      "issuerName": "COCA COLA CO",
       "ownerName": "ARROYO MANUEL",
       "role": "Executive Vice President",
       "periodOfReport": "2026-11-17",
@@ -7604,47 +7619,6 @@
       ],
       "filedDate": "2026-06-11",
       "accessionNumber": "0000021344-26-000150",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "KO",
-      "issuerName": "COCA COLA CO",
-      "ownerName": "MANN JENNIFER K",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-06-08",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000148/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-06-08",
-          "shares": 51606.0,
-          "pricePerShare": 59.485,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-06-08",
-          "shares": 51606.0,
-          "pricePerShare": 79.457,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-06-08",
-          "shares": 48394.0,
-          "pricePerShare": 50.4383,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-06-08",
-          "shares": 48394.0,
-          "pricePerShare": 79.4556,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-06-10",
-      "accessionNumber": "0000021344-26-000148",
       "filingLagDays": 2
     },
     {
@@ -8561,6 +8535,17 @@
     {
       "issuerTicker": "ADBE",
       "issuerName": "ADOBE INC.",
+      "ownerName": "Chakravarthy Anil",
+      "role": "President and CEO",
+      "periodOfReport": "2026-11-27",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000158480526000003/",
+      "transactions": [],
+      "filedDate": "2026-12-01",
+      "accessionNumber": "0001584805-26-000003"
+    },
+    {
+      "issuerTicker": "ADBE",
+      "issuerName": "ADOBE INC.",
       "ownerName": "Day Steven",
       "role": "Interim CFO and SVP",
       "periodOfReport": "2026-11-15",
@@ -9277,75 +9262,6 @@
       ],
       "filedDate": "2026-07-31",
       "accessionNumber": "0000796343-26-000137",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "ADBE",
-      "issuerName": "ADOBE INC.",
-      "ownerName": "NARAYEN SHANTANU",
-      "role": "Director, Chair and CEO",
-      "periodOfReport": "2026-07-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000135/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-07-15",
-          "shares": 2200.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-07-15",
-          "shares": 1090.0,
-          "pricePerShare": 224.56,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-07-15",
-          "shares": 1264.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-07-15",
-          "shares": 626.0,
-          "pricePerShare": 224.56,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-07-15",
-          "shares": 1977.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-07-15",
-          "shares": 980.0,
-          "pricePerShare": 224.56,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-07-15",
-          "shares": 2857.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-07-15",
-          "shares": 1416.0,
-          "pricePerShare": 224.56,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-07-17",
-      "accessionNumber": "0000796343-26-000135",
       "filingLagDays": 2
     },
     {
@@ -10560,6 +10476,26 @@
     {
       "issuerTicker": "WMT",
       "issuerName": "Walmart Inc.",
+      "ownerName": "Kumar Suresh",
+      "role": "Chief Technology Officer",
+      "periodOfReport": "2026-11-27",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-11-27",
+          "shares": 33268.0,
+          "pricePerShare": 131.86,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-01",
+      "accessionNumber": "0001781198-26-000010",
+      "filingLagDays": 4
+    },
+    {
+      "issuerTicker": "WMT",
+      "issuerName": "Walmart Inc.",
       "ownerName": "Milum Dwayne M",
       "role": "SVP & Controller",
       "periodOfReport": "2026-11-23",
@@ -10885,26 +10821,6 @@
       "filedDate": "2026-10-16",
       "accessionNumber": "0001992808-26-000029",
       "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "WMT",
-      "issuerName": "Walmart Inc.",
-      "ownerName": "Dallaire Seth",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-10-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000019/",
-      "transactions": [
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-06",
-          "shares": 386.619,
-          "pricePerShare": 105.07,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-08",
-      "accessionNumber": "0002058309-26-000019",
-      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
