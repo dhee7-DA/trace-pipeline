@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-02T18:37:59.046694Z",
+  "generated_at_utc": "2026-12-03T22:27:48.959494Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -12414,8 +12414,8 @@
           "value_thousands_usd": 92940826,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "VAL",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "VALE S A",
@@ -64586,8 +64586,8 @@
           "value_thousands_usd": 3363880,
           "shares": null,
           "action": "Decreased",
-          "ticker": "FHI",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FEDERATED HERMES INC",
@@ -64595,8 +64595,8 @@
           "value_thousands_usd": 7013894,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "FHI",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FEDEX CORP",
@@ -113699,8 +113699,8 @@
           "value_thousands_usd": 66268,
           "shares": null,
           "action": "Decreased",
-          "ticker": "NG",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "NOVAGOLD RESOURCES INC",
@@ -113708,8 +113708,8 @@
           "value_thousands_usd": 993200,
           "shares": null,
           "action": "Decreased",
-          "ticker": "NG",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "NOVAGOLD RESOURCES INC",
@@ -113717,8 +113717,8 @@
           "value_thousands_usd": 2540883,
           "shares": null,
           "action": "Increased",
-          "ticker": "NG",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "NOVAGOLD RESOURCES INC",
@@ -113726,8 +113726,8 @@
           "value_thousands_usd": 2428400,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "NG",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "NOVANTA INC",
@@ -155189,8 +155189,8 @@
           "value_thousands_usd": 5010884,
           "shares": null,
           "action": "Increased",
-          "ticker": "UTZ",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "UTZ BRANDS INC",
@@ -155198,8 +155198,8 @@
           "value_thousands_usd": 1912350,
           "shares": null,
           "action": "Increased",
-          "ticker": "UTZ",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "UTZ BRANDS INC",
@@ -155207,8 +155207,8 @@
           "value_thousands_usd": 89761,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "UTZ",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "UWM HOLDINGS CORPORATION",
@@ -155369,8 +155369,8 @@
           "value_thousands_usd": 126318029,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "VAL",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "VALARIS LTD",
@@ -155378,8 +155378,8 @@
           "value_thousands_usd": 21632260,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "VAL",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "VALARIS LTD",
@@ -155387,8 +155387,8 @@
           "value_thousands_usd": 114875,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "VAL",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "VALARIS LTD",
@@ -155396,8 +155396,8 @@
           "value_thousands_usd": 9485216,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "VAL",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "VALE S A",
