@@ -1,8 +1,28 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-03T22:27:31.685625Z",
+  "generated_at_utc": "2026-12-04T11:48:20.994861Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
+    {
+      "issuerTicker": "AAPL",
+      "issuerName": "Apple Inc.",
+      "ownerName": "Newstead Jennifer",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-01",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-01",
+          "shares": 2398.0,
+          "pricePerShare": 350.93,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-03",
+      "accessionNumber": "0001140361-26-046868",
+      "filingLagDays": 2
+    },
     {
       "issuerTicker": "AAPL",
       "issuerName": "Apple Inc.",
@@ -449,61 +469,6 @@
       ],
       "filedDate": "2026-10-05",
       "accessionNumber": "0001140361-26-038672",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "AAPL",
-      "issuerName": "Apple Inc.",
-      "ownerName": "Ternus John",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038669/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-10-01",
-          "shares": 99878.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-01",
-          "shares": 49054.0,
-          "pricePerShare": 330.32,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 3564.0,
-          "pricePerShare": 331.38,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 5348.0,
-          "pricePerShare": 332.26,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 12746.0,
-          "pricePerShare": 333.34,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 3754.0,
-          "pricePerShare": 334.05,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0001140361-26-038669",
       "filingLagDays": 4
     },
     {
@@ -5170,6 +5135,26 @@
       ],
       "filedDate": "2026-09-24",
       "accessionNumber": "0000731766-26-000234",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Baker Charles D.",
+      "role": "Director",
+      "periodOfReport": "2026-09-22",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000233/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-09-22",
+          "shares": 15.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-09-24",
+      "accessionNumber": "0000731766-26-000233",
       "filingLagDays": 2
     },
     {
@@ -11455,6 +11440,53 @@
     {
       "issuerTicker": "PLTR",
       "issuerName": "Palantir Technologies Inc.",
+      "ownerName": "Stat Lauren Elaina Friedman",
+      "role": "Director",
+      "periodOfReport": "2026-12-01",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000184024426000025/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-01",
+          "shares": 1389.0,
+          "pricePerShare": 180.0,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-03",
+      "accessionNumber": "0001840244-26-000025",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "PLTR",
+      "issuerName": "Palantir Technologies Inc.",
+      "ownerName": "Sankar Shyam",
+      "role": "See Remarks",
+      "periodOfReport": "2026-12-01",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/",
+      "transactions": [
+        {
+          "transactionCode": "C",
+          "transactionDate": "2026-12-01",
+          "shares": 115320.0,
+          "pricePerShare": null,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-01",
+          "shares": 115320.0,
+          "pricePerShare": 175.0168,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-03",
+      "accessionNumber": "0001824159-26-000023",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "PLTR",
+      "issuerName": "Palantir Technologies Inc.",
       "ownerName": "THIEL PETER",
       "role": "Reporting Person",
       "periodOfReport": "2026-11-20",
@@ -12586,95 +12618,6 @@
       "filedDate": "2026-10-30",
       "accessionNumber": "0001824159-26-000015",
       "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "PLTR",
-      "issuerName": "Palantir Technologies Inc.",
-      "ownerName": "Glazer David A.",
-      "role": "See Remarks",
-      "periodOfReport": "2026-10-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000012/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-28",
-          "shares": 211208.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-30",
-      "accessionNumber": "0001823940-26-000012",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "PLTR",
-      "issuerName": "Palantir Technologies Inc.",
-      "ownerName": "Moore Alexander D.",
-      "role": "Director",
-      "periodOfReport": "2026-10-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000024/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 600.0,
-          "pricePerShare": 193.4133,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 1600.0,
-          "pricePerShare": 195.1327,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 2400.0,
-          "pricePerShare": 195.8857,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 900.0,
-          "pricePerShare": 196.7972,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 2700.0,
-          "pricePerShare": 198.1277,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 3500.0,
-          "pricePerShare": 199.068,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 4200.0,
-          "pricePerShare": 200.1463,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 100.0,
-          "pricePerShare": 200.66,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-19",
-      "accessionNumber": "0001823952-26-000024",
-      "filingLagDays": 4
     },
     {
       "issuerTicker": "CRWD",
