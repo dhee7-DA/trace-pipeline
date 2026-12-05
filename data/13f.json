@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-04T11:48:38.962365Z",
+  "generated_at_utc": "2026-12-05T04:51:57.292127Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -2330,8 +2330,8 @@
           "value_thousands_usd": 2415946008,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "HERTZ GLOBAL HLDGS INC",
@@ -25004,8 +25004,8 @@
           "value_thousands_usd": 72208,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "CRMT",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "AMERICAS GOLD AND SILVER COR",
@@ -38288,8 +38288,8 @@
           "value_thousands_usd": 4119105,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BROOKFIELD CORP",
@@ -38297,8 +38297,8 @@
           "value_thousands_usd": 3660584,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BROOKFIELD CORP",
@@ -38306,8 +38306,8 @@
           "value_thousands_usd": 20254186,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BROOKFIELD CORP",
@@ -38315,8 +38315,8 @@
           "value_thousands_usd": 10989044,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BN",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BROOKFIELD INFRASTRUCTURE CO",
@@ -38324,8 +38324,8 @@
           "value_thousands_usd": 2284666,
           "shares": null,
           "action": "Increased",
-          "ticker": "BIPC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BROOKFIELD INFRASTRUCTURE CO",
@@ -38333,8 +38333,8 @@
           "value_thousands_usd": 370344,
           "shares": null,
           "action": "Decreased",
-          "ticker": "BIPC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BROOKFIELD INFRASTRUCTURE CO",
@@ -38342,8 +38342,8 @@
           "value_thousands_usd": 4230183,
           "shares": null,
           "action": "Increased",
-          "ticker": "BIPC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BROOKFIELD INFRASTRUCTURE CO",
@@ -38351,8 +38351,8 @@
           "value_thousands_usd": 822591,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "BIPC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BROOKFIELD INFRASTRUCTURE PA",
@@ -64586,8 +64586,8 @@
           "value_thousands_usd": 3363880,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "FHI",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "FEDERATED HERMES INC",
@@ -64595,8 +64595,8 @@
           "value_thousands_usd": 7013894,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "FHI",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "FEDEX CORP",

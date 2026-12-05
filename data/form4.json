@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-04T11:48:20.994861Z",
+  "generated_at_utc": "2026-12-05T04:51:40.217373Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
     {
@@ -795,6 +795,26 @@
     {
       "issuerTicker": "NVDA",
       "issuerName": "NVIDIA CORP",
+      "ownerName": "COXE TENCH",
+      "role": "Director",
+      "periodOfReport": "2026-12-02",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/",
+      "transactions": [
+        {
+          "transactionCode": "G",
+          "transactionDate": "2026-12-02",
+          "shares": 500000.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-04",
+      "accessionNumber": "0001197647-26-000015",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "NVDA",
+      "issuerName": "NVIDIA CORP",
       "ownerName": "Teter Timothy S.",
       "role": "EVP, General Counsel and Sec",
       "periodOfReport": "2026-11-19",
@@ -1280,40 +1300,6 @@
       ],
       "filedDate": "2026-09-02",
       "accessionNumber": "0001199039-26-000012",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "NVDA",
-      "issuerName": "NVIDIA CORP",
-      "ownerName": "Teter Timothy S.",
-      "role": "EVP, General Counsel and Sec",
-      "periodOfReport": "2026-08-31",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000010/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-08-31",
-          "shares": 6692.0,
-          "pricePerShare": 216.8411,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-08-31",
-          "shares": 13913.0,
-          "pricePerShare": 217.9514,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-08-31",
-          "shares": 9395.0,
-          "pricePerShare": 218.5265,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-09-02",
-      "accessionNumber": "0001696841-26-000010",
       "filingLagDays": 2
     },
     {
@@ -4376,6 +4362,60 @@
     {
       "issuerTicker": "V",
       "issuerName": "VISA INC.",
+      "ownerName": "Fabara Paul D",
+      "role": "CHIEF RISK & CLIENT SVCS OFC",
+      "periodOfReport": "2026-12-03",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 6902.0,
+          "pricePerShare": 423.99,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-04",
+      "accessionNumber": "0001403161-26-000170",
+      "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "V",
+      "issuerName": "VISA INC.",
+      "ownerName": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY",
+      "periodOfReport": "2026-12-03",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 10880.0,
+          "pricePerShare": 424.03,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 4187.0,
+          "pricePerShare": 426.28,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 4172.0,
+          "pricePerShare": 426.87,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-04",
+      "accessionNumber": "0001403161-26-000169",
+      "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "V",
+      "issuerName": "VISA INC.",
       "ownerName": "Taneja Rajat",
       "role": "PRESIDENT, TECHNOLOGY",
       "periodOfReport": "2026-11-30",
@@ -4799,95 +4839,6 @@
       ],
       "filedDate": "2026-11-23",
       "accessionNumber": "0001403161-26-000153",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "V",
-      "issuerName": "VISA INC.",
-      "ownerName": "Taneja Rajat",
-      "role": "PRESIDENT, TECHNOLOGY",
-      "periodOfReport": "2026-11-19",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000152/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 4174.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 3608.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 3856.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-19",
-          "shares": 5921.0,
-          "pricePerShare": 402.25,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-23",
-          "shares": 4005.0,
-          "pricePerShare": 405.0,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-23",
-      "accessionNumber": "0001403161-26-000152",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "V",
-      "issuerName": "VISA INC.",
-      "ownerName": "MCINERNEY RYAN",
-      "role": "Director, Chief Executive Officer",
-      "periodOfReport": "2026-11-19",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000151/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 6595.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 6079.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 7584.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-19",
-          "shares": 10308.0,
-          "pricePerShare": 402.25,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-23",
-      "accessionNumber": "0001403161-26-000151",
       "filingLagDays": 4
     },
     {
@@ -12622,6 +12573,242 @@
     {
       "issuerTicker": "CRWD",
       "issuerName": "CrowdStrike Holdings, Inc.",
+      "ownerName": "Kurtz George",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-02",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000223/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 300.0,
+          "pricePerShare": 277.99,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-04",
+      "accessionNumber": "0001778564-26-000223",
+      "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "CRWD",
+      "issuerName": "CrowdStrike Holdings, Inc.",
+      "ownerName": "Kurtz George",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-02",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 244.0,
+          "pricePerShare": 223.09,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 329.0,
+          "pricePerShare": 224.65,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 1068.0,
+          "pricePerShare": 225.78,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 947.0,
+          "pricePerShare": 226.53,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 905.0,
+          "pricePerShare": 227.82,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 1039.0,
+          "pricePerShare": 228.47,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 512.0,
+          "pricePerShare": 229.67,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 420.0,
+          "pricePerShare": 230.5,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 512.0,
+          "pricePerShare": 232.26,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 281.0,
+          "pricePerShare": 232.92,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 306.0,
+          "pricePerShare": 234.15,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 437.0,
+          "pricePerShare": 235.37,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 1297.0,
+          "pricePerShare": 236.54,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 575.0,
+          "pricePerShare": 237.34,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 141.0,
+          "pricePerShare": 238.39,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-02",
+          "shares": 987.0,
+          "pricePerShare": 239.25,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 100.0,
+          "pricePerShare": 261.3,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 200.0,
+          "pricePerShare": 264.87,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 300.0,
+          "pricePerShare": 266.06,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 376.0,
+          "pricePerShare": 267.18,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 524.0,
+          "pricePerShare": 268.03,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 400.0,
+          "pricePerShare": 269.1,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 700.0,
+          "pricePerShare": 270.4,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 1800.0,
+          "pricePerShare": 271.46,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 1400.0,
+          "pricePerShare": 272.63,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 1300.0,
+          "pricePerShare": 273.61,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 1072.0,
+          "pricePerShare": 274.62,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 628.0,
+          "pricePerShare": 275.68,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-03",
+          "shares": 900.0,
+          "pricePerShare": 277.06,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-04",
+      "accessionNumber": "0001778564-26-000222",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "CRWD",
+      "issuerName": "CrowdStrike Holdings, Inc.",
       "ownerName": "GANDHI SAMEER K",
       "role": "Reporting Person",
       "periodOfReport": "2026-12-01",
@@ -14487,130 +14674,6 @@
       ],
       "filedDate": "2026-11-04",
       "accessionNumber": "0001778564-26-000202",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "ownerName": "GANDHI SAMEER K",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-11-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000029/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 1069.0,
-          "pricePerShare": 241.13,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 2193.0,
-          "pricePerShare": 242.0,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 1719.0,
-          "pricePerShare": 243.08,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 1059.0,
-          "pricePerShare": 244.02,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 1058.0,
-          "pricePerShare": 245.12,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 571.0,
-          "pricePerShare": 246.16,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 719.0,
-          "pricePerShare": 247.27,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 1359.0,
-          "pricePerShare": 248.4,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 2512.0,
-          "pricePerShare": 249.43,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 1427.0,
-          "pricePerShare": 250.16,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 314.0,
-          "pricePerShare": 251.19,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-04",
-      "accessionNumber": "0001201326-26-000029",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "ownerName": "Podbere Burt W.",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-11-02",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000026/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 710.0,
-          "pricePerShare": 250.54,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 4410.0,
-          "pricePerShare": 251.81,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-02",
-          "shares": 2590.0,
-          "pricePerShare": 252.93,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-04",
-      "accessionNumber": "0001778610-26-000026",
       "filingLagDays": 2
     },
     {
