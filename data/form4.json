@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-05T04:51:40.217373Z",
+  "generated_at_utc": "2026-12-08T08:43:40.908124Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
     {
@@ -4362,6 +4362,26 @@
     {
       "issuerTicker": "V",
       "issuerName": "VISA INC.",
+      "ownerName": "ROTTENBERG JULIE B",
+      "role": "GENERAL COUNSEL",
+      "periodOfReport": "2026-12-03",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000171/",
+      "transactions": [
+        {
+          "transactionCode": "G",
+          "transactionDate": "2026-12-03",
+          "shares": 343.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0001403161-26-000171",
+      "filingLagDays": 4
+    },
+    {
+      "issuerTicker": "V",
+      "issuerName": "VISA INC.",
       "ownerName": "Fabara Paul D",
       "role": "CHIEF RISK & CLIENT SVCS OFC",
       "periodOfReport": "2026-12-03",
@@ -4798,47 +4818,6 @@
       ],
       "filedDate": "2026-11-23",
       "accessionNumber": "0001403161-26-000155",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "V",
-      "issuerName": "VISA INC.",
-      "ownerName": "Suh Chris",
-      "role": "CHIEF FINANCIAL OFFICER",
-      "periodOfReport": "2026-11-19",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000153/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 3006.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 2405.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-19",
-          "shares": 2828.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-19",
-          "shares": 3853.0,
-          "pricePerShare": 402.25,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-23",
-      "accessionNumber": "0001403161-26-000153",
       "filingLagDays": 4
     },
     {
@@ -7456,498 +7435,302 @@
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "George Sarah Catherine",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-11-12",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000138/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-12",
-          "shares": 756.439,
-          "pricePerShare": 1096.01,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-13",
-      "accessionNumber": "0000909832-26-000138",
-      "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "COST",
-      "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "Jones Teresa A.",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-11-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000136/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-11",
-          "shares": 900.0,
-          "pricePerShare": 1083.953,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "G",
-          "transactionDate": "2026-11-11",
-          "shares": 200.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-12",
-      "accessionNumber": "0000909832-26-000136",
-      "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "COST",
-      "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "Sullivan John Christopher",
-      "role": "Executive VP",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000131/",
+      "ownerName": "Wilderotter Mary Agnes",
+      "role": "Director",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000169/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 4552.0,
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 572.834,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 647.297,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 975.02,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 732.304,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 835.794,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
         }
       ],
-      "filedDate": "2026-10-27",
-      "accessionNumber": "0000909832-26-000131",
-      "filingLagDays": 5
-    },
-    {
-      "issuerTicker": "COST",
-      "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "Self Adam Webb",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000129/",
-      "transactions": [
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 61.663,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 64.211,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 57.332,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 36.044,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 40.517,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-27",
-      "accessionNumber": "0000909832-26-000129",
-      "filingLagDays": 5
-    },
-    {
-      "issuerTicker": "COST",
-      "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "POLIT JAVIER",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000127/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 4129.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 390.872,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 294.297,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 337.01,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 549.437,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-27",
-      "accessionNumber": "0000909832-26-000127",
-      "filingLagDays": 5
-    },
-    {
-      "issuerTicker": "COST",
-      "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "MILLERCHIP GARY",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000125/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 6140.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 313.451,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 500.323,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 816.968,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000125",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000169",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "Vachris Roland Michael",
       "role": "Director, President and CEO",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000124/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000167/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 13973.0,
+          "transactionDate": "2026-12-04",
+          "shares": 678.486,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 1403.592,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 1120.544,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 1131.478,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000124",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000167",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "Wilderotter Mary Agnes",
-      "role": "Director",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000123/",
+      "ownerName": "Sullivan John Christopher",
+      "role": "Executive VP",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000165/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 266.0,
+          "transactionDate": "2026-12-04",
+          "shares": 182.047,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000123",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000165",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "STANTON JOHN W",
       "role": "Director",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000122/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000163/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 266.0,
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000122",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000163",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "COST",
+      "issuerName": "COSTCO WHOLESALE CORP /NEW",
+      "ownerName": "Self Adam Webb",
+      "role": "Executive Vice President",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000161/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 42.741,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000161",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "Raimondo Gina Marie",
       "role": "Director",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000121/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000159/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 266.0,
+          "transactionDate": "2026-12-04",
+          "shares": 10.25,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000121",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000159",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "RAIKES JEFFREY S",
       "role": "Director",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000120/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000157/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 266.0,
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000120",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000157",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "Klauer James C",
+      "ownerName": "MILLERCHIP GARY",
       "role": "Executive Vice President",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000119/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000154/",
       "transactions": [
         {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 190.678,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 396.177,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 529.972,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 442.688,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 541.85,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 317.325,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000119",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000154",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "JEWELL SARAH MR SALLY",
       "role": "Director",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000117/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000152/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 266.0,
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000117",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000152",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "JAMES HAMILTON E",
       "role": "Director",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000115/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000150/",
       "transactions": [
         {
           "transactionCode": "A",
-          "transactionDate": "2026-10-22",
-          "shares": 266.0,
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
           "pricePerShare": 0.0,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000115",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000150",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "George Sarah Catherine",
       "role": "Executive Vice President",
-      "periodOfReport": "2026-10-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000113/",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000148/",
       "transactions": [
         {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 59.988,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 62.467,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 55.774,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 34.821,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-22",
-          "shares": 46.711,
-          "pricePerShare": 1018.21,
-          "acquiredOrDisposed": "Disposed"
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 42.765,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-10-26",
-      "accessionNumber": "0000909832-26-000113",
-      "filingLagDays": 4
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000148",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "COST",
+      "issuerName": "COSTCO WHOLESALE CORP /NEW",
+      "ownerName": "DENMAN KENNETH D",
+      "role": "Director",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000146/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000146",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "COST",
+      "issuerName": "COSTCO WHOLESALE CORP /NEW",
+      "ownerName": "DECKER SUSAN L",
+      "role": "Director",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000144/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 13.95,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000144",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "COST",
+      "issuerName": "COSTCO WHOLESALE CORP /NEW",
+      "ownerName": "Barbre Tiffany Marie",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000142/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 134.55,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000142",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "COST",
+      "issuerName": "COSTCO WHOLESALE CORP /NEW",
+      "ownerName": "Adamo Claudine",
+      "role": "Executive Vice President",
+      "periodOfReport": "2026-12-04",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000140/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-04",
+          "shares": 83.644,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-07",
+      "accessionNumber": "0000909832-26-000140",
+      "filingLagDays": 3
     },
     {
       "issuerTicker": "NFLX",
