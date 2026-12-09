@@ -1,6 +1,6 @@
 {
   "source": "Tiered: Quiver Quantitative (vendor-api) + Senate eFD (scraped) + House Clerk index (index-only)",
-  "generated_at_utc": "2026-12-08T08:45:40.045762Z",
+  "generated_at_utc": "2026-12-09T08:06:37.390376Z",
   "note": "Each trade carries its own 'confidence' field \u2014 vendor-api and scraped trades have real ticker/amount; index-only trades confirm a filing exists and link the source PDF but do not claim ticker/amount, which would require OCR this pipeline deliberately does not perform.",
   "trades": [
     {
@@ -5909,6 +5909,18 @@
     },
     {
       "confidence": "index-only",
+      "person": "Daniel Goldman",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/7/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+    },
+    {
+      "confidence": "index-only",
       "person": "Josh Gottheimer",
       "chamber": "House",
       "party": null,
@@ -7982,6 +7994,18 @@
       "tradeDate": null,
       "disclosedDate": "10/30/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035734.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Carol Devine Miller",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/7/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
     },
     {
       "confidence": "index-only",
