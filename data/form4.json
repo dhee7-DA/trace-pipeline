@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-09T08:04:48.713291Z",
+  "generated_at_utc": "2026-12-10T11:41:37.805630Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
     {
@@ -693,6 +693,26 @@
     {
       "issuerTicker": "NVDA",
       "issuerName": "NVIDIA CORP",
+      "ownerName": "Dabiri John",
+      "role": "Director",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-07",
+          "shares": 439.0,
+          "pricePerShare": 129.72,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001818224-26-000008",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "NVDA",
+      "issuerName": "NVIDIA CORP",
       "ownerName": "COXE TENCH",
       "role": "Director",
       "periodOfReport": "2026-12-02",
@@ -1136,68 +1156,6 @@
       ],
       "filedDate": "2026-09-04",
       "accessionNumber": "0001197647-26-000009",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "NVDA",
-      "issuerName": "NVIDIA CORP",
-      "ownerName": "STEVENS MARK A",
-      "role": "Director",
-      "periodOfReport": "2026-08-31",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000012/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-08-31",
-          "shares": 447400.0,
-          "pricePerShare": 220.0959,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-08-31",
-          "shares": 137600.0,
-          "pricePerShare": 220.9105,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-01",
-          "shares": 63501.0,
-          "pricePerShare": 220.0589,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-02",
-          "shares": 300000.0,
-          "pricePerShare": 220.0761,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-02",
-          "shares": 300000.0,
-          "pricePerShare": 222.9204,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-02",
-          "shares": 300000.0,
-          "pricePerShare": 224.0715,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-09-02",
-          "shares": 300000.0,
-          "pricePerShare": 226.2704,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-09-02",
-      "accessionNumber": "0001199039-26-000012",
       "filingLagDays": 2
     },
     {
@@ -2631,6 +2589,54 @@
       "issuerName": "Meta Platforms, Inc.",
       "ownerName": "Olivan Javier",
       "role": "Chief Operating Officer",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-07",
+          "shares": 837.0,
+          "pricePerShare": 638.48,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-07",
+          "shares": 82.0,
+          "pricePerShare": 638.48,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-07",
+          "shares": 57.0,
+          "pricePerShare": 638.48,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-07",
+          "shares": 82.0,
+          "pricePerShare": 638.48,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-07",
+          "shares": 408.0,
+          "pricePerShare": 638.48,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0000950103-26-019066",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "META",
+      "issuerName": "Meta Platforms, Inc.",
+      "ownerName": "Olivan Javier",
+      "role": "Chief Operating Officer",
       "periodOfReport": "2026-11-30",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/",
       "transactions": [
@@ -3142,54 +3148,6 @@
       ],
       "filedDate": "2026-11-17",
       "accessionNumber": "0000950103-26-017699",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "ownerName": "Bosworth Andrew",
-      "role": "Chief Technology Officer",
-      "periodOfReport": "2026-11-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326017698/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-15",
-          "shares": 6791.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-15",
-          "shares": 1961.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-15",
-          "shares": 2679.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-11-15",
-          "shares": 4958.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-15",
-          "shares": 8128.0,
-          "pricePerShare": 641.69,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-17",
-      "accessionNumber": "0000950103-26-017698",
       "filingLagDays": 2
     },
     {
@@ -8729,6 +8687,68 @@
     {
       "issuerTicker": "CRM",
       "issuerName": "Salesforce, Inc.",
+      "ownerName": "Harris Parker",
+      "role": "Director, Co-Founder",
+      "periodOfReport": "2026-12-08",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-08",
+          "shares": 138725.0,
+          "pricePerShare": 154.14,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-08",
+          "shares": 19650.0,
+          "pricePerShare": 181.3274,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-08",
+          "shares": 34585.0,
+          "pricePerShare": 182.3502,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-08",
+          "shares": 63669.0,
+          "pricePerShare": 183.2276,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-08",
+          "shares": 13092.0,
+          "pricePerShare": 183.9157,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-08",
+          "shares": 4854.0,
+          "pricePerShare": 185.2269,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-08",
+          "shares": 2875.0,
+          "pricePerShare": 186.0036,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001108524-26-000264",
+      "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "CRM",
+      "issuerName": "Salesforce, Inc.",
       "ownerName": "Niles Sabastian",
       "role": "President and CLO",
       "periodOfReport": "2026-11-22",
@@ -9060,47 +9080,6 @@
       ],
       "filedDate": "2026-09-23",
       "accessionNumber": "0001108524-26-000220",
-      "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "CRM",
-      "issuerName": "Salesforce, Inc.",
-      "ownerName": "Niles Sabastian",
-      "role": "President and CLO",
-      "periodOfReport": "2026-09-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000217/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-09-22",
-          "shares": 1015.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-09-22",
-          "shares": 562.0,
-          "pricePerShare": 233.28,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-09-22",
-          "shares": 1017.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-09-22",
-          "shares": 563.0,
-          "pricePerShare": 233.28,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-09-23",
-      "accessionNumber": "0001108524-26-000217",
       "filingLagDays": 1
     },
     {
@@ -10273,316 +10252,309 @@
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Lu Lee-Chung",
+      "ownerName": "Yuan Lipen",
       "role": "VP",
-      "periodOfReport": "2026-11-20",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000211403226000002/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000868/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-20",
-          "shares": 2000.0,
-          "pricePerShare": 60.57,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "P",
-          "transactionDate": "2026-11-20",
-          "shares": 3000.0,
-          "pricePerShare": 60.57,
+          "transactionDate": "2026-12-07",
+          "shares": 43.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-20",
-      "accessionNumber": "0002114032-26-000002",
-      "filingLagDays": 0
-    },
-    {
-      "issuerTicker": "TSM",
-      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "BURNS URSULA M",
-      "role": "Director",
-      "periodOfReport": "2026-11-17",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000803/",
-      "transactions": [
-        {
-          "transactionCode": "P",
-          "transactionDate": "2026-11-17",
-          "shares": 1375.0,
-          "pricePerShare": 363.665,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-18",
-      "accessionNumber": "0001046179-26-000803",
-      "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "TSM",
-      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Wu Shien-Yang",
-      "role": "SVP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000794/",
-      "transactions": [
-        {
-          "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 59.0,
-          "pricePerShare": 70.5,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000794",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000868",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "ownerName": "Yoo Chue-San",
       "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000793/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000867/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
+          "transactionDate": "2026-12-07",
           "shares": 54.0,
-          "pricePerShare": 70.5,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000793",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000867",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "ownerName": "Yeap Choh Fei",
       "role": "SVP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000792/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000866/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 57.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 58.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000792",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000866",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Zhang Kevin Xiaoqiang",
-      "role": "SVP and Deputy Co-COO",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000791/",
+      "ownerName": "Mii Yuh-Jier",
+      "role": "EVP and Co-COO",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000862/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 65.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 74.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000791",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "TSM",
-      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Wu Yi-Huang",
-      "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000790/",
-      "transactions": [
-        {
-          "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 41.0,
-          "pricePerShare": 70.5,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000790",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "TSM",
-      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Yuan Lipen",
-      "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000789/",
-      "transactions": [
-        {
-          "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 43.0,
-          "pricePerShare": 70.5,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000789",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000862",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "ownerName": "Tien Bor-Zen",
       "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000782/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000861/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 43.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 44.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         },
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 6.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 7.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000782",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000861",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Lin Chris Horng-Dar",
-      "role": "VP and CIO",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000781/",
+      "ownerName": "Wang Ying-Lang",
+      "role": "SVP",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000860/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 50.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 57.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000781",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000860",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Hwang Yuan-Ko",
+      "ownerName": "Wu Shien-Yang",
+      "role": "SVP",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000859/",
+      "transactions": [
+        {
+          "transactionCode": "P",
+          "transactionDate": "2026-12-07",
+          "shares": 58.0,
+          "pricePerShare": 70.14,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000859",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "TSM",
+      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "ownerName": "Wu Yi-Huang",
       "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000780/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000858/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 41.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 42.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000780",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000858",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "ownerName": "Wei Che-Chia",
       "role": "Director, Chairman and CEO",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000779/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000857/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 155.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 156.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000779",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000857",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Jang Syun-Ming",
-      "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000778/",
+      "ownerName": "Lin Chris Horng-Dar",
+      "role": "VP and CIO",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000850/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 51.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 49.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000778",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000850",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ownerName": "Ku Yao-Ching",
+      "ownerName": "Lu Lee-Chung",
       "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000777/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000849/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
+          "transactionDate": "2026-12-07",
+          "shares": 53.0,
+          "pricePerShare": 70.14,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000849",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "TSM",
+      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "ownerName": "Lin Shyue-Shyh",
+      "role": "VP",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000848/",
+      "transactions": [
+        {
+          "transactionCode": "P",
+          "transactionDate": "2026-12-07",
           "shares": 48.0,
-          "pricePerShare": 70.5,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000777",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000848",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "TSM",
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "ownerName": "Lu Chin-Sheng",
       "role": "VP",
-      "periodOfReport": "2026-11-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000776/",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000847/",
       "transactions": [
         {
           "transactionCode": "P",
-          "transactionDate": "2026-11-06",
-          "shares": 40.0,
-          "pricePerShare": 70.5,
+          "transactionDate": "2026-12-07",
+          "shares": 39.0,
+          "pricePerShare": 70.14,
           "acquiredOrDisposed": "Acquired"
         }
       ],
-      "filedDate": "2026-11-10",
-      "accessionNumber": "0001046179-26-000776",
-      "filingLagDays": 4
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000847",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "TSM",
+      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "ownerName": "Ku Yao-Ching",
+      "role": "VP",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000846/",
+      "transactions": [
+        {
+          "transactionCode": "P",
+          "transactionDate": "2026-12-07",
+          "shares": 49.0,
+          "pricePerShare": 70.14,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000846",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "TSM",
+      "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "ownerName": "Jang Syun-Ming",
+      "role": "VP",
+      "periodOfReport": "2026-12-07",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000845/",
+      "transactions": [
+        {
+          "transactionCode": "P",
+          "transactionDate": "2026-12-07",
+          "shares": 51.0,
+          "pricePerShare": 70.14,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-09",
+      "accessionNumber": "0001046179-26-000845",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "COIN",

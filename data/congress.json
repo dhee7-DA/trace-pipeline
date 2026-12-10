@@ -1,8 +1,92 @@
 {
   "source": "Tiered: Quiver Quantitative (vendor-api) + Senate eFD (scraped) + House Clerk index (index-only)",
-  "generated_at_utc": "2026-12-09T08:06:37.390376Z",
+  "generated_at_utc": "2026-12-10T11:43:08.677551Z",
   "note": "Each trade carries its own 'confidence' field \u2014 vendor-api and scraped trades have real ticker/amount; index-only trades confirm a filing exists and link the source PDF but do not claim ticker/amount, which would require OCR this pipeline deliberately does not perform.",
   "trades": [
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Sale (Full)",
+      "amountRange": "$250,001 - $500,000",
+      "tradeDate": "11/13/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Sale (Full)",
+      "amountRange": "$100,001 - $250,000",
+      "tradeDate": "11/10/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Purchase",
+      "amountRange": "$100,001 - $250,000",
+      "tradeDate": "11/10/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Purchase",
+      "amountRange": "$100,001 - $250,000",
+      "tradeDate": "11/12/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Purchase",
+      "amountRange": "$100,001 - $250,000",
+      "tradeDate": "11/12/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Purchase",
+      "amountRange": "$500,001 - $1,000,000",
+      "tradeDate": "11/12/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
+    {
+      "confidence": "scraped",
+      "person": null,
+      "chamber": "Senate",
+      "party": null,
+      "ticker": "--",
+      "transactionType": "Purchase",
+      "amountRange": "$250,001 - $500,000",
+      "tradeDate": "11/12/2026",
+      "disclosedDate": null,
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/"
+    },
     {
       "confidence": "scraped",
       "person": null,
@@ -4817,6 +4901,18 @@
     },
     {
       "confidence": "index-only",
+      "person": "Steve Cohen",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/8/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf"
+    },
+    {
+      "confidence": "index-only",
       "person": "Tom Cole",
       "chamber": "House",
       "party": null,
@@ -6305,6 +6401,54 @@
     },
     {
       "confidence": "index-only",
+      "person": "Diana Harshbarger",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "11/23/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Diana Harshbarger",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "11/23/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Diana Harshbarger",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "11/23/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Diana Harshbarger",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "11/23/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf"
+    },
+    {
+      "confidence": "index-only",
       "person": "Kevin Hern",
       "chamber": "House",
       "party": null,
@@ -7476,6 +7620,18 @@
       "transactionType": null,
       "amountRange": null,
       "tradeDate": null,
+      "disclosedDate": "11/30/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Sam T. Liccardo",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
       "disclosedDate": "12/3/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf"
     },
@@ -7850,6 +8006,18 @@
       "tradeDate": null,
       "disclosedDate": "11/6/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035775.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "John J Mr McGuire",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/8/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
     },
     {
       "confidence": "index-only",
@@ -8849,6 +9017,42 @@
     },
     {
       "confidence": "index-only",
+      "person": "Harold Dallas Rogers",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/3/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Harold Dallas Rogers",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/3/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Harold Dallas Rogers",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/3/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf"
+    },
+    {
+      "confidence": "index-only",
       "person": "John W. Rose",
       "chamber": "House",
       "party": null,
@@ -9098,6 +9302,18 @@
       "tradeDate": null,
       "disclosedDate": "11/5/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Maria Elvira Salazar",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/8/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
     },
     {
       "confidence": "index-only",
@@ -9878,6 +10094,18 @@
       "tradeDate": null,
       "disclosedDate": "10/2/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Tony Wied",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/4/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf"
     },
     {
       "confidence": "index-only",
