@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-12T12:36:26.462686Z",
+  "generated_at_utc": "2026-12-15T17:11:23.198045Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -2665,8 +2665,8 @@
           "value_thousands_usd": 115903674,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "PSNL",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "Proto Labs Inc",
@@ -3448,8 +3448,8 @@
           "value_thousands_usd": 135553266,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "ARKB",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "Natera Inc",
@@ -7932,8 +7932,8 @@
           "value_thousands_usd": 13069022,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "GRAB",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "GRACO INC",
@@ -12414,7 +12414,7 @@
           "value_thousands_usd": 92940826,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "VAL",
+          "ticker": "VALWF",
           "tickerConfidence": "exact"
         },
         {
@@ -20477,8 +20477,8 @@
           "value_thousands_usd": 241743024,
           "shares": null,
           "action": "Increased",
-          "ticker": "AES",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "AES CORP",
@@ -20486,8 +20486,8 @@
           "value_thousands_usd": 1431890,
           "shares": null,
           "action": "Decreased",
-          "ticker": "AES",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "AES CORP",
@@ -20495,8 +20495,8 @@
           "value_thousands_usd": 13950676,
           "shares": null,
           "action": "Increased",
-          "ticker": "AES",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "AES CORP",
@@ -20504,8 +20504,8 @@
           "value_thousands_usd": 3580470,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "AES",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "AEVA TECHNOLOGIES INC",
@@ -25004,8 +25004,8 @@
           "value_thousands_usd": 72208,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "CRMTQ",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "AMERICAS GOLD AND SILVER COR",
@@ -28190,8 +28190,8 @@
           "value_thousands_usd": 3909828,
           "shares": null,
           "action": "Increased",
-          "ticker": "ARKB",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "ARK 21SHARES BITCOIN ETF",
@@ -28199,8 +28199,8 @@
           "value_thousands_usd": 4844781,
           "shares": null,
           "action": "Increased",
-          "ticker": "ARKB",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "ARK 21SHARES BITCOIN ETF",
@@ -28208,8 +28208,8 @@
           "value_thousands_usd": 675636,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "ARKB",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "ARK ETF TR",
@@ -34382,8 +34382,8 @@
           "value_thousands_usd": 4292181,
           "shares": null,
           "action": "Increased",
-          "ticker": "TECH",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BIO-TECHNE CORP",
@@ -34391,8 +34391,8 @@
           "value_thousands_usd": 3333620,
           "shares": null,
           "action": "Increased",
-          "ticker": "TECH",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BIO-TECHNE CORP",
@@ -34400,8 +34400,8 @@
           "value_thousands_usd": 3742931,
           "shares": null,
           "action": "Increased",
-          "ticker": "TECH",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BIO-TECHNE CORP",
@@ -34409,8 +34409,8 @@
           "value_thousands_usd": 1333448,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "TECH",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BIOAGE LABS INC",
@@ -35957,8 +35957,8 @@
           "value_thousands_usd": 102010,
           "shares": null,
           "action": "Increased",
-          "ticker": "BLNK",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BLINK CHARGING CO",
@@ -35966,8 +35966,8 @@
           "value_thousands_usd": 69930,
           "shares": null,
           "action": "Increased",
-          "ticker": "BLNK",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BLINK CHARGING CO",
@@ -35975,8 +35975,8 @@
           "value_thousands_usd": 156628,
           "shares": null,
           "action": "Increased",
-          "ticker": "BLNK",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BLINK CHARGING CO",
@@ -35984,8 +35984,8 @@
           "value_thousands_usd": 66042,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "BLNK",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BLOCK H & R INC",
@@ -39071,8 +39071,8 @@
           "value_thousands_usd": 104073,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BZFD",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BUZZFEED INC",
@@ -39080,8 +39080,8 @@
           "value_thousands_usd": 120973,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BZFD",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BUZZFEED INC",
@@ -39089,8 +39089,8 @@
           "value_thousands_usd": 30510,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "BZFD",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "BW LPG LTD",
@@ -44669,8 +44669,8 @@
           "value_thousands_usd": 68434,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "CING",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "CINGULATE INC",
@@ -44678,8 +44678,8 @@
           "value_thousands_usd": 88605,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "CING",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "CINGULATE INC",
@@ -44687,8 +44687,8 @@
           "value_thousands_usd": 807370,
           "shares": null,
           "action": "Decreased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "CING",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "CINGULATE INC",
@@ -44696,8 +44696,8 @@
           "value_thousands_usd": 985545,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "CING",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "CINTAS CORP",
@@ -75710,8 +75710,8 @@
           "value_thousands_usd": 37918053,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "GRAB",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "GRAB HOLDINGS LIMITED",
@@ -75719,8 +75719,8 @@
           "value_thousands_usd": 64153755,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "GRAB",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "GRAB HOLDINGS LIMITED",
@@ -75728,8 +75728,8 @@
           "value_thousands_usd": 37551073,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "GRAB",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "GRABAGUN DIGITAL HLDGS INC",
@@ -95267,8 +95267,8 @@
           "value_thousands_usd": 44569,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "JBDI",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "JBG SMITH PPTYS",
@@ -104249,8 +104249,8 @@
           "value_thousands_usd": 251040,
           "shares": null,
           "action": "Increased",
-          "ticker": "HZO",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "MARINEMAX INC",
@@ -104258,8 +104258,8 @@
           "value_thousands_usd": 222903,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "HZO",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "MARKEL GROUP INC",
@@ -112061,8 +112061,8 @@
           "value_thousands_usd": 554407,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "NXTC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "NEXTDECADE CORP",
@@ -117416,8 +117416,8 @@
           "value_thousands_usd": 572556,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "OBK",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "ORION DIGITAL CORP",
@@ -118235,8 +118235,8 @@
           "value_thousands_usd": 162299,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "PIII",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "PACCAR INC",
@@ -121241,8 +121241,8 @@
           "value_thousands_usd": 1162392,
           "shares": null,
           "action": "Decreased",
-          "ticker": "PSNL",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "PERSONALIS INC",
@@ -121250,8 +121250,8 @@
           "value_thousands_usd": 2152786,
           "shares": null,
           "action": "Increased",
-          "ticker": "PSNL",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "PERSONALIS INC",
@@ -121259,8 +121259,8 @@
           "value_thousands_usd": 1198208,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "PSNL",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "PERSPECTIVE THERAPEUTICS INC",
@@ -123509,8 +123509,8 @@
           "value_thousands_usd": 227652,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "POWB",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "POWERCOMPUTE INC",
@@ -141068,8 +141068,8 @@
           "value_thousands_usd": 207001,
           "shares": null,
           "action": "Decreased",
-          "ticker": "LAB",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "STANDARD BIOTOOLS INC",
@@ -141077,8 +141077,8 @@
           "value_thousands_usd": 1695925,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "LAB",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "STANDARD LITHIUM CORP",
@@ -155369,7 +155369,7 @@
           "value_thousands_usd": 126318029,
           "shares": null,
           "action": "Increased",
-          "ticker": "VAL",
+          "ticker": "VALWF",
           "tickerConfidence": "exact"
         },
         {
@@ -155378,7 +155378,7 @@
           "value_thousands_usd": 21632260,
           "shares": null,
           "action": "Increased",
-          "ticker": "VAL",
+          "ticker": "VALWF",
           "tickerConfidence": "exact"
         },
         {
@@ -155387,7 +155387,7 @@
           "value_thousands_usd": 114875,
           "shares": null,
           "action": "Decreased",
-          "ticker": "VAL",
+          "ticker": "VALWF",
           "tickerConfidence": "exact"
         },
         {
@@ -155396,7 +155396,7 @@
           "value_thousands_usd": 9485216,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "VAL",
+          "ticker": "VALWF",
           "tickerConfidence": "exact"
         },
         {
