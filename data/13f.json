@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-16T10:26:02.237869Z",
+  "generated_at_utc": "2026-12-17T03:41:03.593748Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -52445,8 +52445,8 @@
           "value_thousands_usd": 36076,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "DRMA",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "DESCARTES SYS GROUP INC",
@@ -70994,8 +70994,8 @@
           "value_thousands_usd": 91760,
           "shares": null,
           "action": "Decreased",
-          "ticker": "FULC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FULCRUM THERAPEUTICS INC",
@@ -71003,8 +71003,8 @@
           "value_thousands_usd": 1909885,
           "shares": null,
           "action": "Increased",
-          "ticker": "FULC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FULCRUM THERAPEUTICS INC",
@@ -71012,8 +71012,8 @@
           "value_thousands_usd": 879490,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "FULC",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "FULGENT GENETICS INC",

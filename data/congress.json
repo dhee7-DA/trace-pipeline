@@ -1,6 +1,6 @@
 {
   "source": "Tiered: Quiver Quantitative (vendor-api) + Senate eFD (scraped) + House Clerk index (index-only)",
-  "generated_at_utc": "2026-12-16T10:27:29.632497Z",
+  "generated_at_utc": "2026-12-17T03:42:37.408484Z",
   "note": "Each trade carries its own 'confidence' field \u2014 vendor-api and scraped trades have real ticker/amount; index-only trades confirm a filing exists and link the source PDF but do not claim ticker/amount, which would require OCR this pipeline deliberately does not perform.",
   "trades": [
     {
@@ -4781,6 +4781,18 @@
     },
     {
       "confidence": "index-only",
+      "person": "Gilbert Cisneros",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/15/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+    },
+    {
+      "confidence": "index-only",
       "person": "Katherine M. Clark",
       "chamber": "House",
       "party": null,
@@ -6194,6 +6206,18 @@
       "tradeDate": null,
       "disclosedDate": "11/5/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Josh Gottheimer",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/15/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
     },
     {
       "confidence": "index-only",
@@ -9986,6 +10010,18 @@
       "tradeDate": null,
       "disclosedDate": "7/19/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035042.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "William R. Timmons",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/15/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
     },
     {
       "confidence": "index-only",
