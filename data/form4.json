@@ -1,8 +1,76 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-17T03:40:46.242254Z",
+  "generated_at_utc": "2026-12-18T02:52:42.286790Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
+    {
+      "issuerTicker": "AAPL",
+      "issuerName": "Apple Inc.",
+      "ownerName": "Borders Ben",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-15",
+          "shares": 239.0,
+          "pricePerShare": null,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-12-15",
+          "shares": 125.0,
+          "pricePerShare": 327.68,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 114.0,
+          "pricePerShare": 326.64,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0001140361-26-048649",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "AAPL",
+      "issuerName": "Apple Inc.",
+      "ownerName": "Newstead Jennifer",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 2398.0,
+          "pricePerShare": 332.42,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-15",
+          "shares": 30104.0,
+          "pricePerShare": null,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-12-15",
+          "shares": 16216.0,
+          "pricePerShare": 327.68,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0001140361-26-048647",
+      "filingLagDays": 2
+    },
     {
       "issuerTicker": "AAPL",
       "issuerName": "Apple Inc.",
@@ -367,88 +435,6 @@
       "filedDate": "2026-10-15",
       "accessionNumber": "0001140361-26-039785",
       "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "AAPL",
-      "issuerName": "Apple Inc.",
-      "ownerName": "Newstead Jennifer",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-10-06",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126039158/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-06",
-          "shares": 2399.0,
-          "pricePerShare": 332.01,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-08",
-      "accessionNumber": "0001140361-26-039158",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "AAPL",
-      "issuerName": "Apple Inc.",
-      "ownerName": "COOK TIMOTHY D",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038674/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-10-01",
-          "shares": 374541.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-10-01",
-          "shares": 199038.0,
-          "pricePerShare": 330.32,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 23143.0,
-          "pricePerShare": 331.44,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 39492.0,
-          "pricePerShare": 332.16,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 88239.0,
-          "pricePerShare": 333.26,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-02",
-          "shares": 40879.0,
-          "pricePerShare": 333.94,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "G",
-          "transactionDate": "2026-10-02",
-          "shares": 26325.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0001140361-26-038674",
-      "filingLagDays": 4
     },
     {
       "issuerTicker": "MSFT",
@@ -1793,6 +1779,88 @@
     {
       "issuerTicker": "GOOGL",
       "issuerName": "Alphabet Inc.",
+      "ownerName": "ARNOLD FRANCES",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 0.4,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 1.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 1.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 1.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0001193125-26-501737",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "GOOGL",
+      "issuerName": "Alphabet Inc.",
+      "ownerName": "Shriram Kavitark Ram",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-14",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 0.4,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 1.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 1.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-14",
+          "shares": 1.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0001193125-26-501733",
+      "filingLagDays": 3
+    },
+    {
+      "issuerTicker": "GOOGL",
+      "issuerName": "Alphabet Inc.",
       "ownerName": "Washington Robin L",
       "role": "Reporting Person",
       "periodOfReport": "2026-12-14",
@@ -2350,74 +2418,6 @@
       "filedDate": "2026-12-02",
       "accessionNumber": "0001193125-26-485640",
       "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "GOOGL",
-      "issuerName": "Alphabet Inc.",
-      "ownerName": "Schindler Philipp",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-11-25",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/",
-      "transactions": [
-        {
-          "transactionCode": "C",
-          "transactionDate": "2026-11-25",
-          "shares": 1997.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-25",
-          "shares": 2016.0,
-          "pricePerShare": 276.58,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "C",
-          "transactionDate": "2026-11-25",
-          "shares": 1998.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-30",
-      "accessionNumber": "0001193125-26-482552",
-      "filingLagDays": 5
-    },
-    {
-      "issuerTicker": "GOOGL",
-      "issuerName": "Alphabet Inc.",
-      "ownerName": "Pichai Sundar",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-11-25",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/",
-      "transactions": [
-        {
-          "transactionCode": "C",
-          "transactionDate": "2026-11-25",
-          "shares": 3671.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-25",
-          "shares": 3705.0,
-          "pricePerShare": 278.58,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "C",
-          "transactionDate": "2026-11-25",
-          "shares": 3671.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-30",
-      "accessionNumber": "0001193125-26-482550",
-      "filingLagDays": 5
     },
     {
       "issuerTicker": "META",
@@ -4521,6 +4521,286 @@
     {
       "issuerTicker": "UNH",
       "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Gottlieb Scott",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000302/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 7.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000302",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "MONTGOMERY RICE VALERIE MD",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000301/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 54.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000301",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Zaetta Christopher R",
+      "role": "EVP & Chief Legal Officer",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000300/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 74.413,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000300",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "DeVeydt Wayne S",
+      "role": "Chief Financial Officer",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000299/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 118.031,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000299",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "HEMSLEY STEPHEN J",
+      "role": "Director, CEO, UHG",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000298/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 56.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000298",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Gil Kristen",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000297/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 13.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000297",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Conway Patrick Hugh",
+      "role": "Chief Executive Officer, Optum",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000296/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 101.138,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000296",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "MCNABB FREDERICK WILLIAM III",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000295/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 65.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000295",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Noseworthy John H",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000294/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 53.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000294",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Baker Charles D.",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000293/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 19.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000293",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "FLYNN TIMOTHY PATRICK",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000292/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 77.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000292",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "GARCIA PAUL R",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000291/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 18.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000291",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Stankiewicz Dennis Andrew",
+      "role": "Chief Accounting Officer",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000290/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 56.757,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000290",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "Noel Timothy John",
+      "role": "Chief Executive Officer,  UHC",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000289/",
+      "transactions": [
+        {
+          "transactionCode": "A",
+          "transactionDate": "2026-12-15",
+          "shares": 89.234,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000731766-26-000289",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
       "ownerName": "HEMSLEY STEPHEN J",
       "role": "Director, CEO, UHG",
       "periodOfReport": "2026-11-19",
@@ -4537,293 +4817,6 @@
       "filedDate": "2026-11-23",
       "accessionNumber": "0000731766-26-000284",
       "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Noel Timothy John",
-      "role": "Chief Executive Officer,  UHC",
-      "periodOfReport": "2026-11-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/",
-      "transactions": [
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-11-11",
-          "shares": 586.536,
-          "pricePerShare": 402.94,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-13",
-      "accessionNumber": "0000731766-26-000280",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Noseworthy John H",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000253/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 240.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000253",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "MONTGOMERY RICE VALERIE MD",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000252/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 257.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000252",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "MCNABB FREDERICK WILLIAM III",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000251/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 291.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000251",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Gottlieb Scott",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000250/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 257.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000250",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Gil Kristen",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000249/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 240.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000249",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "GARCIA PAUL R",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000248/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 155.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 103.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000248",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "FLYNN TIMOTHY PATRICK",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000247/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 262.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000247",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Baker Charles D.",
-      "role": "Director",
-      "periodOfReport": "2026-10-01",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000246/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-01",
-          "shares": 257.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-10-05",
-      "accessionNumber": "0000731766-26-000246",
-      "filingLagDays": 4
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "MCNABB FREDERICK WILLIAM III",
-      "role": "Director",
-      "periodOfReport": "2026-09-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000235/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-09-22",
-          "shares": 57.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-09-24",
-      "accessionNumber": "0000731766-26-000235",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Stankiewicz Dennis Andrew",
-      "role": "Chief Accounting Officer",
-      "periodOfReport": "2026-09-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000234/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-09-22",
-          "shares": 51.084,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-09-24",
-      "accessionNumber": "0000731766-26-000234",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Baker Charles D.",
-      "role": "Director",
-      "periodOfReport": "2026-09-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000233/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-09-22",
-          "shares": 15.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-09-24",
-      "accessionNumber": "0000731766-26-000233",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "FLYNN TIMOTHY PATRICK",
-      "role": "Director",
-      "periodOfReport": "2026-09-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000232/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-09-22",
-          "shares": 68.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-09-24",
-      "accessionNumber": "0000731766-26-000232",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "Noseworthy John H",
-      "role": "Director",
-      "periodOfReport": "2026-09-22",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000231/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-09-22",
-          "shares": 46.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-09-24",
-      "accessionNumber": "0000731766-26-000231",
-      "filingLagDays": 2
     },
     {
       "issuerTicker": "JNJ",
@@ -5152,6 +5145,26 @@
       "transactions": [],
       "filedDate": "2026-06-11",
       "accessionNumber": "0000200406-26-000125"
+    },
+    {
+      "issuerTicker": "XOM",
+      "issuerName": "ExxonMobil Holdings Corp",
+      "ownerName": "Chapman Neil A",
+      "role": "Senior Vice President",
+      "periodOfReport": "2026-12-16",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000056/",
+      "transactions": [
+        {
+          "transactionCode": "G",
+          "transactionDate": "2026-12-16",
+          "shares": 1295.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0002115436-26-000056",
+      "filingLagDays": 1
     },
     {
       "issuerTicker": "XOM",
@@ -5508,26 +5521,6 @@
       ],
       "filedDate": "2026-11-25",
       "accessionNumber": "0002115436-26-000028",
-      "filingLagDays": 1
-    },
-    {
-      "issuerTicker": "XOM",
-      "issuerName": "ExxonMobil Holdings Corp",
-      "ownerName": "Buchanan Susan Elaine",
-      "role": "VP - CAO & Controller",
-      "periodOfReport": "2026-11-24",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000026/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-11-24",
-          "shares": 24100.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-11-25",
-      "accessionNumber": "0002115436-26-000026",
       "filingLagDays": 1
     },
     {
@@ -7080,6 +7073,26 @@
     {
       "issuerTicker": "COST",
       "issuerName": "COSTCO WHOLESALE CORP /NEW",
+      "ownerName": "POLIT JAVIER",
+      "role": "Executive Vice President",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 865.0,
+          "pricePerShare": 1021.28,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000909832-26-000195",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "COST",
+      "issuerName": "COSTCO WHOLESALE CORP /NEW",
       "ownerName": "Barbre Tiffany Marie",
       "role": "Reporting Person",
       "periodOfReport": "2026-12-14",
@@ -7362,26 +7375,6 @@
       ],
       "filedDate": "2026-12-07",
       "accessionNumber": "0000909832-26-000150",
-      "filingLagDays": 3
-    },
-    {
-      "issuerTicker": "COST",
-      "issuerName": "COSTCO WHOLESALE CORP /NEW",
-      "ownerName": "George Sarah Catherine",
-      "role": "Executive Vice President",
-      "periodOfReport": "2026-12-04",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000148/",
-      "transactions": [
-        {
-          "transactionCode": "A",
-          "transactionDate": "2026-12-04",
-          "shares": 42.765,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        }
-      ],
-      "filedDate": "2026-12-07",
-      "accessionNumber": "0000909832-26-000148",
       "filingLagDays": 3
     },
     {
@@ -7746,6 +7739,170 @@
       ],
       "filedDate": "2026-11-05",
       "accessionNumber": "0001065280-26-000316",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "ADBE",
+      "issuerName": "ADOBE INC.",
+      "ownerName": "NARAYEN SHANTANU",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 35326.0,
+          "pricePerShare": 198.1138,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 19676.0,
+          "pricePerShare": 198.9469,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 1221.0,
+          "pricePerShare": 199.4824,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 4373.0,
+          "pricePerShare": 195.7579,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 9301.0,
+          "pricePerShare": 196.6031,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 6310.0,
+          "pricePerShare": 197.5697,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 2465.0,
+          "pricePerShare": 198.7471,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 12791.0,
+          "pricePerShare": 199.7871,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 7362.0,
+          "pricePerShare": 200.4077,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 1175.0,
+          "pricePerShare": 201.4888,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000796343-26-000185",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "ADBE",
+      "issuerName": "ADOBE INC.",
+      "ownerName": "Day Steven",
+      "role": "Interim CFO and SVP",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000184/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-15",
+          "shares": 312.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-12-15",
+          "shares": 154.0,
+          "pricePerShare": 198.12,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000796343-26-000184",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "ADBE",
+      "issuerName": "ADOBE INC.",
+      "ownerName": "Pentland Adele Louise",
+      "role": "Chief Legal Officer & EVP",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000183/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-15",
+          "shares": 1950.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-12-15",
+          "shares": 966.0,
+          "pricePerShare": 198.12,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000796343-26-000183",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "ADBE",
+      "issuerName": "ADOBE INC.",
+      "ownerName": "Forusz Jillian",
+      "role": "SVP & CAO",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000182/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-15",
+          "shares": 226.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "F",
+          "transactionDate": "2026-12-15",
+          "shares": 112.0,
+          "pricePerShare": 198.12,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000796343-26-000182",
       "filingLagDays": 2
     },
     {
@@ -8352,135 +8509,6 @@
       "filingLagDays": 2
     },
     {
-      "issuerTicker": "ADBE",
-      "issuerName": "ADOBE INC.",
-      "ownerName": "Forusz Jillian",
-      "role": "SVP & CAO",
-      "periodOfReport": "2026-09-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000152/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-09-15",
-          "shares": 227.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-09-15",
-          "shares": 112.0,
-          "pricePerShare": 257.76,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-09-15",
-          "shares": 2858.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-09-15",
-          "shares": 1416.0,
-          "pricePerShare": 257.76,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-09-17",
-      "accessionNumber": "0000796343-26-000152",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "ADBE",
-      "issuerName": "ADOBE INC.",
-      "ownerName": "Day Steven",
-      "role": "Interim CFO and SVP",
-      "periodOfReport": "2026-09-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000151/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-09-15",
-          "shares": 312.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-09-15",
-          "shares": 154.0,
-          "pricePerShare": 257.76,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-09-15",
-          "shares": 1429.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-09-15",
-          "shares": 708.0,
-          "pricePerShare": 257.76,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-09-17",
-      "accessionNumber": "0000796343-26-000151",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "ADBE",
-      "issuerName": "ADOBE INC.",
-      "ownerName": "Day Steven",
-      "role": "Interim CFO and SVP",
-      "periodOfReport": "2026-08-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000139/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-08-15",
-          "shares": 58.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "F",
-          "transactionDate": "2026-08-15",
-          "shares": 28.0,
-          "pricePerShare": 264.02,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-08-17",
-      "accessionNumber": "0000796343-26-000139",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "ADBE",
-      "issuerName": "ADOBE INC.",
-      "ownerName": "Forusz Jillian",
-      "role": "SVP & CAO",
-      "periodOfReport": "2026-07-29",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000137/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-07-29",
-          "shares": 416.0,
-          "pricePerShare": 264.33,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-07-31",
-      "accessionNumber": "0000796343-26-000137",
-      "filingLagDays": 2
-    },
-    {
       "issuerTicker": "CRM",
       "issuerName": "Salesforce, Inc.",
       "ownerName": "Niles Sabastian",
@@ -8870,6 +8898,109 @@
       "filedDate": "2026-09-23",
       "accessionNumber": "0001108524-26-000225",
       "filingLagDays": 1
+    },
+    {
+      "issuerTicker": "AMD",
+      "issuerName": "ADVANCED MICRO DEVICES INC",
+      "ownerName": "Su Lisa T",
+      "role": "Director, Chair, President & CEO",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 7920.0,
+          "pricePerShare": 410.05,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 32080.0,
+          "pricePerShare": 411.08,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000002488-26-000231",
+      "filingLagDays": 2
+    },
+    {
+      "issuerTicker": "AMD",
+      "issuerName": "ADVANCED MICRO DEVICES INC",
+      "ownerName": "Norrod Forrest Eugene",
+      "role": "EVP,Networking & Systems Strat",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 480.0,
+          "pricePerShare": 410.53,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 2080.0,
+          "pricePerShare": 411.1,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 120.0,
+          "pricePerShare": 412.8,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 242.0,
+          "pricePerShare": 413.77,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 80.0,
+          "pricePerShare": 414.72,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 800.0,
+          "pricePerShare": 416.94,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 1760.0,
+          "pricePerShare": 418.16,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 4238.0,
+          "pricePerShare": 419.27,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 200.0,
+          "pricePerShare": 419.68,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000002488-26-000229",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "AMD",
@@ -9382,109 +9513,6 @@
       "filedDate": "2026-11-13",
       "accessionNumber": "0000002488-26-000195",
       "filingLagDays": 3
-    },
-    {
-      "issuerTicker": "AMD",
-      "issuerName": "ADVANCED MICRO DEVICES INC",
-      "ownerName": "Denzel Nora",
-      "role": "Director",
-      "periodOfReport": "2026-11-11",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000193/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-11",
-          "shares": 9000.0,
-          "pricePerShare": 564.88,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-13",
-      "accessionNumber": "0000002488-26-000193",
-      "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "AMD",
-      "issuerName": "ADVANCED MICRO DEVICES INC",
-      "ownerName": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG",
-      "periodOfReport": "2026-10-15",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000184/",
-      "transactions": [
-        {
-          "transactionCode": "M",
-          "transactionDate": "2026-10-15",
-          "shares": 7262.0,
-          "pricePerShare": 84.85,
-          "acquiredOrDisposed": "Acquired"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 816.0,
-          "pricePerShare": 535.15,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 823.0,
-          "pricePerShare": 536.11,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 476.0,
-          "pricePerShare": 537.39,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 1208.0,
-          "pricePerShare": 538.24,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 917.0,
-          "pricePerShare": 539.35,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 1969.0,
-          "pricePerShare": 540.31,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 4699.0,
-          "pricePerShare": 541.16,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 2218.0,
-          "pricePerShare": 542.09,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-10-15",
-          "shares": 4136.0,
-          "pricePerShare": 543.03,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-10-19",
-      "accessionNumber": "0000002488-26-000184",
-      "filingLagDays": 4
     },
     {
       "issuerTicker": "WMT",
@@ -10596,6 +10624,68 @@
       "filedDate": "2026-08-24",
       "accessionNumber": "0001679788-26-000096",
       "filingLagDays": 4
+    },
+    {
+      "issuerTicker": "PLTR",
+      "issuerName": "Palantir Technologies Inc.",
+      "ownerName": "Moore Alexander D.",
+      "role": "Director",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/",
+      "transactions": [
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 827.0,
+          "pricePerShare": 176.2918,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 1148.0,
+          "pricePerShare": 177.4356,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 3869.0,
+          "pricePerShare": 178.3995,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 5932.0,
+          "pricePerShare": 179.3385,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 3324.0,
+          "pricePerShare": 180.3791,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 800.0,
+          "pricePerShare": 181.415,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 100.0,
+          "pricePerShare": 182.13,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0001823952-26-000028",
+      "filingLagDays": 2
     },
     {
       "issuerTicker": "PLTR",
@@ -11760,23 +11850,163 @@
       "filingLagDays": 2
     },
     {
-      "issuerTicker": "PLTR",
-      "issuerName": "Palantir Technologies Inc.",
-      "ownerName": "Sankar Shyam",
-      "role": "See Remarks",
-      "periodOfReport": "2026-10-28",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000015/",
+      "issuerTicker": "CRWD",
+      "issuerName": "CrowdStrike Holdings, Inc.",
+      "ownerName": "Kurtz George",
+      "role": "Reporting Person",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000234/",
       "transactions": [
         {
-          "transactionCode": "A",
-          "transactionDate": "2026-10-28",
-          "shares": 564830.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Acquired"
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 300.0,
+          "pricePerShare": 222.82,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 200.0,
+          "pricePerShare": 223.92,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 200.0,
+          "pricePerShare": 225.68,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 1100.0,
+          "pricePerShare": 227.03,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 300.0,
+          "pricePerShare": 228.13,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 800.0,
+          "pricePerShare": 229.5,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 800.0,
+          "pricePerShare": 230.43,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 2200.0,
+          "pricePerShare": 232.08,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 1300.0,
+          "pricePerShare": 233.42,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 1900.0,
+          "pricePerShare": 234.29,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 700.0,
+          "pricePerShare": 235.07,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-15",
+          "shares": 200.0,
+          "pricePerShare": 236.25,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 153.0,
+          "pricePerShare": 229.01,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 163.0,
+          "pricePerShare": 230.17,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 395.0,
+          "pricePerShare": 231.06,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 438.0,
+          "pricePerShare": 232.3,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 1089.0,
+          "pricePerShare": 233.28,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 1653.0,
+          "pricePerShare": 234.24,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 3078.0,
+          "pricePerShare": 235.31,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 2026.0,
+          "pricePerShare": 236.29,
+          "acquiredOrDisposed": "Disposed"
+        },
+        {
+          "transactionCode": "S",
+          "transactionDate": "2026-12-16",
+          "shares": 1005.0,
+          "pricePerShare": 237.01,
+          "acquiredOrDisposed": "Disposed"
         }
       ],
-      "filedDate": "2026-10-30",
-      "accessionNumber": "0001824159-26-000015",
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0001778564-26-000234",
       "filingLagDays": 2
     },
     {
@@ -13705,33 +13935,6 @@
       "filingLagDays": 4
     },
     {
-      "issuerTicker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "ownerName": "Kurtz George",
-      "role": "Reporting Person",
-      "periodOfReport": "2026-11-10",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000209/",
-      "transactions": [
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-12",
-          "shares": 1870.0,
-          "pricePerShare": 229.3,
-          "acquiredOrDisposed": "Disposed"
-        },
-        {
-          "transactionCode": "S",
-          "transactionDate": "2026-11-12",
-          "shares": 668.0,
-          "pricePerShare": 230.06,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-13",
-      "accessionNumber": "0001778564-26-000209",
-      "filingLagDays": 1
-    },
-    {
       "issuerTicker": "AMT",
       "issuerName": "AMERICAN TOWER CORP /MA/",
       "ownerName": "Font Juan",
@@ -15393,6 +15596,33 @@
       "filingLagDays": 2
     },
     {
+      "issuerTicker": "BAC",
+      "issuerName": "BANK OF AMERICA CORP /DE/",
+      "ownerName": "MOYNIHAN BRIAN T",
+      "role": "Director, Chair and CEO",
+      "periodOfReport": "2026-12-15",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000627/",
+      "transactions": [
+        {
+          "transactionCode": "M",
+          "transactionDate": "2026-12-15",
+          "shares": 18083.0,
+          "pricePerShare": null,
+          "acquiredOrDisposed": "Acquired"
+        },
+        {
+          "transactionCode": "D",
+          "transactionDate": "2026-12-15",
+          "shares": 18083.0,
+          "pricePerShare": 44.21,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-17",
+      "accessionNumber": "0000070858-26-000627",
+      "filingLagDays": 2
+    },
+    {
       "issuerTicker": "BMN",
       "issuerName": "BlackRock 2037 Municipal Target Term Trust",
       "ownerName": "BANK OF AMERICA CORP /DE/",
@@ -15783,26 +16013,6 @@
       "filedDate": "2026-11-05",
       "accessionNumber": "0000070858-26-000563",
       "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "PNI",
-      "issuerName": "PIMCO NEW YORK MUNICIPAL INCOME FUND II",
-      "ownerName": "BANK OF AMERICA CORP /DE/",
-      "role": "10% Owner",
-      "periodOfReport": "2026-10-30",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000556/",
-      "transactions": [
-        {
-          "transactionCode": "J",
-          "transactionDate": "2026-10-30",
-          "shares": 200.0,
-          "pricePerShare": null,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-03",
-      "accessionNumber": "0000070858-26-000556",
-      "filingLagDays": 4
     }
   ]
 }
