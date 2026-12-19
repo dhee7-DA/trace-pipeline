@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-18T02:52:59.368582Z",
+  "generated_at_utc": "2026-12-19T02:49:05.926344Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -138098,8 +138098,8 @@
           "value_thousands_usd": 368600,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "SLDP",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "SOLID POWER INC",
@@ -138107,8 +138107,8 @@
           "value_thousands_usd": 1363628,
           "shares": null,
           "action": "Increased",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "SLDP",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "SOLID POWER INC",
@@ -138116,8 +138116,8 @@
           "value_thousands_usd": 295688,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "SLDP",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "SOLIGENIX INC",

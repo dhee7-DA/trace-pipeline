@@ -1,6 +1,6 @@
 {
   "source": "Tiered: Quiver Quantitative (vendor-api) + Senate eFD (scraped) + House Clerk index (index-only)",
-  "generated_at_utc": "2026-12-18T02:54:16.103534Z",
+  "generated_at_utc": "2026-12-19T02:50:30.303009Z",
   "note": "Each trade carries its own 'confidence' field \u2014 vendor-api and scraped trades have real ticker/amount; index-only trades confirm a filing exists and link the source PDF but do not claim ticker/amount, which would require OCR this pipeline deliberately does not perform.",
   "trades": [
     {
@@ -4961,6 +4961,18 @@
     },
     {
       "confidence": "index-only",
+      "person": "Steve Cohen",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/17/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf"
+    },
+    {
+      "confidence": "index-only",
       "person": "Tom Cole",
       "chamber": "House",
       "party": null,
@@ -7118,6 +7130,18 @@
       "tradeDate": null,
       "disclosedDate": "11/19/2026",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf"
+    },
+    {
+      "confidence": "index-only",
+      "person": "Thomas H. Kean",
+      "chamber": "House",
+      "party": null,
+      "ticker": null,
+      "transactionType": null,
+      "amountRange": null,
+      "tradeDate": null,
+      "disclosedDate": "12/17/2026",
+      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
     },
     {
       "confidence": "index-only",
