@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-19T02:49:05.926344Z",
+  "generated_at_utc": "2026-12-22T04:24:17.974826Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -95213,8 +95213,8 @@
           "value_thousands_usd": 3650118,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "JATT",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "JAZZ INVESTMENTS I LTD",
@@ -95267,8 +95267,8 @@
           "value_thousands_usd": 44569,
           "shares": null,
           "action": "Held Steady",
-          "ticker": null,
-          "tickerConfidence": "none"
+          "ticker": "ZYMX",
+          "tickerConfidence": "exact"
         },
         {
           "issuer": "JBG SMITH PPTYS",
@@ -128054,8 +128054,8 @@
           "value_thousands_usd": 187832,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "RPID",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "RAPID7 INC",
