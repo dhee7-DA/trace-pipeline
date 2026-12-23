@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR Form 4 filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-22T04:24:00.678063Z",
+  "generated_at_utc": "2026-12-23T03:47:32.933301Z",
   "note": "Filers must submit within 2 business days of the transaction \u2014 filingLagDays should almost always be 0-2.",
   "filings": [
     {
@@ -4374,6 +4374,26 @@
     {
       "issuerTicker": "UNH",
       "issuerName": "UNITEDHEALTH GROUP INC",
+      "ownerName": "HEMSLEY STEPHEN J",
+      "role": "Director, CEO, UHG",
+      "periodOfReport": "2026-12-18",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/",
+      "transactions": [
+        {
+          "transactionCode": "G",
+          "transactionDate": "2026-12-18",
+          "shares": 23000.0,
+          "pricePerShare": 0.0,
+          "acquiredOrDisposed": "Disposed"
+        }
+      ],
+      "filedDate": "2026-12-22",
+      "accessionNumber": "0000731766-26-000304",
+      "filingLagDays": 4
+    },
+    {
+      "issuerTicker": "UNH",
+      "issuerName": "UNITEDHEALTH GROUP INC",
       "ownerName": "Gottlieb Scott",
       "role": "Director",
       "periodOfReport": "2026-12-15",
@@ -4650,26 +4670,6 @@
       "filedDate": "2026-12-17",
       "accessionNumber": "0000731766-26-000289",
       "filingLagDays": 2
-    },
-    {
-      "issuerTicker": "UNH",
-      "issuerName": "UNITEDHEALTH GROUP INC",
-      "ownerName": "HEMSLEY STEPHEN J",
-      "role": "Director, CEO, UHG",
-      "periodOfReport": "2026-11-19",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/",
-      "transactions": [
-        {
-          "transactionCode": "G",
-          "transactionDate": "2026-11-19",
-          "shares": 5500.0,
-          "pricePerShare": 0.0,
-          "acquiredOrDisposed": "Disposed"
-        }
-      ],
-      "filedDate": "2026-11-23",
-      "accessionNumber": "0000731766-26-000284",
-      "filingLagDays": 4
     },
     {
       "issuerTicker": "JNJ",
