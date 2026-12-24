@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR 13F-HR filings (data.sec.gov)",
-  "generated_at_utc": "2026-12-23T03:47:49.991177Z",
+  "generated_at_utc": "2026-12-24T03:50:47.525092Z",
   "note": "13F holdings reflect a quarter-end period of report and are filed up to 45 days later \u2014 see filedDate vs periodOfReport per manager.",
   "managers": [
     {
@@ -37118,8 +37118,8 @@
           "value_thousands_usd": 397240,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "BOLD",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "BOWMAN CONSULTING GROUP LTD",
@@ -130979,8 +130979,8 @@
           "value_thousands_usd": 26275,
           "shares": null,
           "action": "Held Steady",
-          "ticker": "LAWR",
-          "tickerConfidence": "exact"
+          "ticker": null,
+          "tickerConfidence": "none"
         },
         {
           "issuer": "ROCKET COS INC",
